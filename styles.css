@@ -1,0 +1,510 @@
+/* CSS Variables */
+:root {
+    --pink-dark: #d63384;
+    --pink-medium: #e91e63;
+    --pink-light: #fce4ec;
+    --pink-bg-light: #fff5f5;
+    --dark-green: #2d5016;
+    --dark-blue: #1e3a8a;
+}
+
+/* Global Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, var(--pink-light) 0%, var(--pink-bg-light) 100%);
+    min-height: 100vh;
+}
+
+/* Header Styles */
+.bg-gradient {
+    background: linear-gradient(135deg, var(--pink-dark) 0%, var(--pink-medium) 100%);
+}
+
+/* Button Styles */
+.btn-pink {
+    background-color: var(--pink-dark);
+    border-color: var(--pink-dark);
+    color: white;
+}
+
+.btn-pink:hover {
+    background-color: var(--pink-medium);
+    border-color: var(--pink-medium);
+    color: white;
+}
+
+.btn-outline-pink {
+    border-color: var(--pink-dark);
+    color: var(--pink-dark);
+}
+
+.btn-outline-pink:hover {
+    background-color: var(--pink-dark);
+    border-color: var(--pink-dark);
+    color: white;
+}
+
+.btn-check:checked + .btn-outline-pink {
+    background-color: var(--pink-dark);
+    border-color: var(--pink-dark);
+    color: white;
+}
+
+/* Tab Styles */
+.nav-tabs .nav-link {
+    color: var(--pink-dark);
+    border-color: var(--pink-light);
+    background-color: var(--pink-bg-light);
+}
+
+.nav-tabs .nav-link.active {
+    color: white;
+    background-color: var(--pink-dark);
+    border-color: var(--pink-dark);
+}
+
+.nav-tabs .nav-link:hover {
+    color: var(--pink-medium);
+    border-color: var(--pink-medium);
+}
+
+/* Card Styles */
+.card {
+    border: none;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 15px;
+}
+
+.card-header {
+    background: linear-gradient(135deg, var(--pink-dark) 0%, var(--pink-medium) 100%);
+    color: white;
+    border-radius: 15px 15px 0 0;
+    padding: 1rem 1.5rem;
+}
+
+/* Table Styles */
+.table {
+    border-radius: 10px;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.table th {
+    background-color: var(--pink-bg-light);
+    color: var(--pink-dark);
+    font-weight: 600;
+    border: none;
+    white-space: nowrap;
+    min-width: 80px;
+}
+
+.table td {
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
+/* Specific column widths for sales report */
+#reportContent .table th:nth-child(1), /* Order ID */
+#reportContent .table td:nth-child(1) {
+    min-width: 100px;
+    width: 100px;
+}
+
+#reportContent .table th:nth-child(2), /* Date */
+#reportContent .table td:nth-child(2) {
+    min-width: 120px;
+    width: 120px;
+}
+
+#reportContent .table th:nth-child(3), /* Category */
+#reportContent .table td:nth-child(3) {
+    min-width: 100px;
+    width: 100px;
+}
+
+#reportContent .table th:nth-child(4), /* Size */
+#reportContent .table td:nth-child(4) {
+    min-width: 80px;
+    width: 80px;
+}
+
+#reportContent .table th:nth-child(5), /* Class */
+#reportContent .table td:nth-child(5) {
+    min-width: 100px;
+    width: 100px;
+}
+
+#reportContent .table th:nth-child(6), /* Qty */
+#reportContent .table td:nth-child(6) {
+    min-width: 80px;
+    width: 80px;
+}
+
+#reportContent .table th:nth-child(7), /* Total */
+#reportContent .table td:nth-child(7) {
+    min-width: 120px;
+    width: 120px;
+}
+
+#reportContent .table th:nth-child(8), /* Payment Mode */
+#reportContent .table td:nth-child(8) {
+    min-width: 100px;
+    width: 100px;
+}
+
+#reportContent .table th:nth-child(9), /* Cash Received */
+#reportContent .table td:nth-child(9) {
+    min-width: 120px;
+    width: 120px;
+}
+
+#reportContent .table th:nth-child(10), /* Balance Paid */
+#reportContent .table td:nth-child(10) {
+    min-width: 120px;
+    width: 120px;
+}
+
+/* Modal Styles */
+.modal-header {
+    background: linear-gradient(135deg, var(--pink-dark) 0%, var(--pink-medium) 100%);
+    color: white;
+    border-radius: 15px 15px 0 0;
+}
+
+.modal-content {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Payment Summary Row Styles */
+.payment-summary-row {
+    background-color: transparent !important;
+    color: var(--dark-blue) !important;
+    font-weight: bold;
+}
+
+.payment-summary-row th {
+    background-color: transparent !important;
+    color: var(--dark-blue) !important;
+}
+
+/* Form Styles */
+.form-control:focus {
+    border-color: var(--pink-dark);
+    box-shadow: 0 0 0 0.2rem rgba(214, 51, 132, 0.25);
+}
+
+.form-select:focus {
+    border-color: var(--pink-dark);
+    box-shadow: 0 0 0 0.2rem rgba(214, 51, 132, 0.25);
+}
+
+/* Catalogue Styles */
+.catalogue-list {
+    display: table;
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+.catalogue-item {
+    display: table-row;
+    border-bottom: 1px solid var(--pink-light);
+    transition: all 0.3s ease;
+}
+
+.catalogue-item:hover {
+    background-color: var(--pink-bg-light);
+}
+
+.catalogue-item td {
+    padding: 1rem;
+    vertical-align: middle;
+}
+
+.catalogue-item .item-id {
+    font-weight: bold;
+    color: var(--dark-green);
+}
+
+.catalogue-item .item-price {
+    font-weight: bold;
+    color: var(--dark-green);
+    font-size: 1.1rem;
+}
+
+.catalogue-item .item-stock {
+    color: #28a745;
+}
+
+.catalogue-item .stock-low {
+    color: #dc3545;
+    font-weight: bold;
+}
+
+/* Quantity Controls */
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.quantity-btn {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1px solid var(--pink-dark);
+    background: white;
+    color: var(--pink-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.quantity-btn:hover:not(:disabled) {
+    background-color: var(--pink-dark);
+    color: white;
+}
+
+.quantity-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.quantity-display {
+    min-width: 30px;
+    text-align: center;
+    font-weight: bold;
+    color: var(--pink-dark);
+}
+
+/* Stock Status */
+.stock-status {
+    padding: 0.25rem 0.5rem;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.stock-active {
+    background-color: #28a745;
+    color: white;
+}
+
+.stock-inactive {
+    background-color: #dc3545;
+    color: white;
+}
+
+/* Inline Editing Styles */
+.editable-field {
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.editable-field:hover {
+    background-color: var(--pink-bg-light);
+}
+
+.form-control-sm {
+    font-size: 0.875rem;
+    padding: 0.25rem 0.5rem;
+}
+
+.form-select-sm {
+    font-size: 0.875rem;
+    padding: 0.25rem 0.5rem;
+}
+
+/* Cart Styles */
+.cart-item {
+    border-bottom: 1px solid var(--pink-light);
+    padding: 1rem 0;
+}
+
+.cart-item:last-child {
+    border-bottom: none;
+}
+
+/* Message Styles */
+.message {
+    padding: 1rem 1.5rem;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.message-success {
+    background-color: #d4edda;
+    border: 1px solid #c3e6cb;
+    color: #155724;
+}
+
+.message-error {
+    background-color: #f8d7da;
+    border: 1px solid #f5c6cb;
+    color: #721c24;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 0 1rem;
+    }
+    
+    .card {
+        margin-bottom: 1rem;
+    }
+    
+    .table-responsive {
+        font-size: 0.875rem;
+    }
+    
+    .btn {
+        font-size: 0.875rem;
+        padding: 0.5rem 1rem;
+    }
+    
+    .modal-dialog {
+        margin: 1rem;
+    }
+    
+    .catalogue-item td {
+        padding: 0.5rem;
+        font-size: 0.875rem;
+    }
+    
+    .quantity-controls {
+        gap: 0.25rem;
+    }
+    
+    .quantity-btn {
+        width: 25px;
+        height: 25px;
+        font-size: 0.75rem;
+    }
+}
+
+/* Print Styles */
+@media print {
+    body {
+        background: white;
+    }
+    
+    .no-print {
+        display: none;
+    }
+    
+    .card {
+        box-shadow: none;
+        border: 1px solid #ccc;
+    }
+    
+    .modal {
+        display: none;
+    }
+    
+    /* Ensure report content is fully visible when printing */
+    #reportViewModal {
+        display: block !important;
+        position: static !important;
+        width: 100% !important;
+        max-width: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+    
+    #reportViewModal .modal-dialog {
+        position: static !important;
+        width: 100% !important;
+        max-width: none !important;
+        margin: 0 !important;
+        transform: none !important;
+    }
+    
+    #reportViewModal .modal-content {
+        border: none !important;
+        box-shadow: none !important;
+        border-radius: 0 !important;
+    }
+    
+    #reportViewModal .modal-header {
+        display: none !important;
+    }
+    
+    #reportViewModal .modal-footer {
+        display: none !important;
+    }
+    
+    #reportContent {
+        display: block !important;
+        position: static !important;
+        width: 100% !important;
+        padding: 20px !important;
+    }
+    
+    /* Ensure table footer is visible in print */
+    .table tfoot {
+        display: table-footer-group !important;
+    }
+    
+    .table tfoot tr {
+        display: table-row !important;
+    }
+    
+    .table tfoot th {
+        display: table-cell !important;
+        background-color: #f8f9fa !important;
+        color: #000 !important;
+        border: 1px solid #dee2e6 !important;
+    }
+    
+    .payment-summary-row th {
+        display: table-cell !important;
+        background-color: #f8f9fa !important;
+        color: #1e3a8a !important;
+        border: 1px solid #dee2e6 !important;
+    }
+    
+    /* Hide close buttons and other non-printable elements */
+    .btn-close,
+    .btn {
+        display: none !important;
+    }
+}
+
+/* Loading Spinner */
+.loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid var(--pink-light);
+    border-radius: 50%;
+    border-top-color: var(--pink-dark);
+    animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--pink-bg-light);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--pink-dark);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--pink-medium);
+}
